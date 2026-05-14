@@ -1,15 +1,18 @@
 import React from 'react';
-import Hooks from './components/Hooks'; 
-import HooksDos from "./components/HooksDos";
-import UseState  from  "./components/UseState "
+import UseState from './components/useState/UseState ';
+import UseStateDos from './components/useState/UseStateDos';
+import UseStateTres from './components/useState/UseStateTres';
+import UseEffect from './components/useEffect/UseEffect';
+
 
 
 export default function App() {
   return (
     <div>
-      <Hooks />
-      <HooksDos />
       <UseState />
+      <UseStateDos />
+      <UseStateTres />
+      <UseEffect />
     </div>
   );
 }
